@@ -1,4 +1,3 @@
-# rppg Documentation
 Welcome to rppg's documentation. rPPG is a rppg(remote PPG) & CNIBP(Continuous Non-invassive Blood Pressure) DL framework.
 
 # Join the remotebiosensing time Community
