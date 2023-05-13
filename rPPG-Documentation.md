@@ -11,7 +11,7 @@ This user guide is aimed at those who want to develop new rPPG and cNIBP models 
 # Tutorials
 
 The following tutorial documents are helpful for understanding the concepts of rPPG and cNIBP, as well as learning how to use the rPPG framework:
-* "Introduction to Remote Photoplethysmography (rPPG)" - This tutorial provides an introduction to the concept of rPPG, including how it works and its various applications.
+* "[Introduction to Remote Photoplethysmography (rPPG)](https://github.com/remotebiosensing/rppg/wiki/Introduction-to-Remote-Photoplethysmography-(rPPG))" - This tutorial provides an introduction to the concept of rPPG, including how it works and its various applications.
 * "Introduction to Continuous Non-Invasive Blood Pressure Monitoring (cNIBP)" - This tutorial provides an introduction to the concept of cNIBP, including how it works and its various applications.
 * "rPPG and cNIBP Data Preprocessing Tutorial" - This tutorial provides step-by-step instructions on how to preprocess rPPG and cNIBP data using the rPPG framework.
 * "rPPG and cNIBP Model Development Tutorial" - This tutorial provides step-by-step instructions on how to develop rPPG and cNIBP models using the rPPG framework.
